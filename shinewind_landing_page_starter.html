@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shinewind Group — 빛나는 바람처럼</title>
+  <meta name="description" content="Shinewind Group | 버튜버 기획·매니지먼트" />
+  <meta property="og:title" content="Shinewind Group" />
+  <meta property="og:description" content="빛나는 바람처럼 — Shinewind Group" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.png" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root { --bg: #0b0f1a; --fg: #e8eefc; --muted:#a6b0c3; --brand:#7cc7ff; --card:#12192b; --line:#1f2940; }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Apple SD Gothic Neo,Noto Sans KR,Pretendard,Helvetica,Arial,sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{opacity:.9}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:linear-gradient(180deg,rgba(11,15,26,.95),rgba(11,15,26,.7));backdrop-filter:saturate(160%) blur(8px);border-bottom:1px solid var(--line);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.2px}
+    .logo-mark{width:32px;height:32px;border-radius:8px;background:radial-gradient(120% 120% at 20% 20%, #9be7ff, #6ea8ff 40%, #2a2a72 80%);box-shadow:0 8px 24px rgba(124,199,255,.25)}
+    .nav-links{display:flex;gap:14px;font-size:14px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,#0f1526,#0b1020);color:var(--fg)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:56px 0}
+    .hero h1{font-size:42px;line-height:1.15;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .primary{background:linear-gradient(135deg,#7cc7ff,#8ec5ff 60%,#a3b6ff);color:#031028;border:0;font-weight:700}
+    .glass{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line)}
+    .card{background:linear-gradient(180deg,#0f1526,#0b1020);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.22)}
+    .grid{display:grid;gap:16px}
+    .talents{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+    .talent{overflow:hidden}
+    .talent img{width:100%;height:260px;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+    .talent .inner{padding:14px}
+    .badge{display:inline-block;padding:4px 8px;border-radius:999px;border:1px solid var(--line);font-size:12px;color:var(--muted)}
+    .section{padding:48px 0}
+    .section h2{margin:0 0 8px;font-size:24px}
+    .section p.lead{color:var(--muted);margin:0 0 20px}
+    .links{display:flex;gap:10px;flex-wrap:wrap}
+    .link-btn{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+    .schedule{width:100%;border-collapse:collapse}
+    .schedule th,.schedule td{border-bottom:1px solid var(--line);padding:12px;text-align:left}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted);border:1px solid var(--line);padding:2px 6px;border-radius:6px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.hero h1{font-size:34px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark" aria-hidden="true"></div>
+        <span>Shinewind Group</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#talents">Talents</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#links">Links</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>빛나는 바람처럼, 더 멀리. <br/>Shinewind Group</h1>
+        <p>버튜버 제작 · 매니지먼트 · 크리에이티브 스튜디오. 0기생과 함께 브랜드를 확장합니다.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">문의하기</a>
+          <a class="btn glass" href="#talents">우리 멤버 보기</a>
+        </div>
+      </div>
+      <div class="card" style="padding:18px;">
+        <video src="/promo.mp4" controls style="width:100%;border-radius:12px;display:block;background:#000"></video>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;color:var(--muted);font-size:14px">
+          <span>회사 소개 영상</span>
+          <span class="kbd">/promo.mp4</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="talents" class="section">
+      <h2>Talents</h2>
+      <p class="lead">0기생 — 개국공신 멤버들</p>
+      <div class="grid talents">
+        <!-- 카드 하나 복제해서 멤버 추가하세요 -->
+        <article class="card talent">
+          <img src="/talents/yuriha.jpg" alt="타츠미네 유리하" />
+          <div class="inner">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+              <strong>타츠미네 유리하</strong>
+              <span class="badge">0기생</span>
+            </div>
+            <p style="margin:0;color:var(--muted);font-size:14px">로리+용+기사 콘셉트. 차분한 수다 & ASMR.</p>
+          </div>
+        </article>
+        <article class="card talent">
+          <img src="/talents/member2.jpg" alt="멤버 이름" />
+          <div class="inner">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+              <strong>멤버 이름</strong>
+              <span class="badge">0기생</span>
+            </div>
+            <p style="margin:0;color:var(--muted);font-size:14px">한 줄 소개를 적어주세요.</p>
+          </div>
+        </article>
+        <article class="card talent">
+          <img src="/talents/member3.jpg" alt="멤버 이름" />
+          <div class="inner">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+              <strong>멤버 이름</strong>
+              <span class="badge">0기생</span>
+            </div>
+            <p style="margin:0;color:var(--muted);font-size:14px">한 줄 소개를 적어주세요.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="schedule" class="section">
+      <h2>Schedule</h2>
+      <p class="lead">이번 주 스트리밍</p>
+      <div class="card" style="padding:12px">
+        <table class="schedule">
+          <thead>
+            <tr><th>날짜</th><th>시간(KST)</th><th>멤버</th><th>제목</th><th>링크</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10/10(금)</td><td>20:00</td><td>유리하</td><td>데뷔 기념 토크</td><td><a href="#">치지직</a></td></tr>
+            <tr><td>10/12(일)</td><td>21:00</td><td>멤버2</td><td>게임 스트림</td><td><a href="#">YouTube</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="links" class="section">
+      <h2>Links</h2>
+      <p class="lead">공식 채널</p>
+      <div class="links">
+        <a class="link-btn" href="https://chzzk.naver.com" target="_blank" rel="noopener">치지직</a>
+        <a class="link-btn" href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        <a class="link-btn" href="https://x.com" target="_blank" rel="noopener">X / Twitter</a>
+        <a class="link-btn" href="mailto:hello@shinewind.group">hello@shinewind.group</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p class="lead">제휴/채용/문의</p>
+      <div class="card" style="padding:16px">
+        <form name="contact" method="post" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact" />
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div>
+              <label for="name">이름</label>
+              <input id="name" name="name" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#0e1424;color:var(--fg)" />
+            </div>
+            <div>
+              <label for="email">이메일</label>
+              <input id="email" name="email" type="email" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#0e1424;color:var(--fg)" />
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <label for="message">내용</label>
+            <textarea id="message" name="message" rows="5" required style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#0e1424;color:var(--fg)"></textarea>
+          </div>
+          <div style="display:flex;justify-content:flex-end;margin-top:12px">
+            <button class="btn primary" type="submit">보내기</button>
+          </div>
+        </form>
+        <p style="color:var(--muted);font-size:13px;margin-top:10px">※ Netlify 등 정적 호스팅에서 자동 수집 폼으로 사용할 수 있게 마크업되어 있습니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="y"></span> Shinewind Group — All rights reserved.
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
